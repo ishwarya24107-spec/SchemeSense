@@ -1,0 +1,159 @@
+1
+00:00:01,000 --> 00:00:06,440
+Welcome to SchemeSense, a funding finder and compliance checker for Gram Panchayat officers.
+
+2
+00:00:06,720 --> 00:00:10,120
+It brings twenty-eight Central and State schemes into one place.
+
+3
+00:00:10,400 --> 00:00:16,590
+Seventeen have figures checked against official sources, and the rest are clearly marked as not yet verified.
+
+4
+00:00:16,870 --> 00:00:20,230
+Officers sign in with a mobile number and a one-time password.
+
+5
+00:00:20,510 --> 00:00:25,050
+This is a demo login. Choosing Admin unlocks the Rule Lab and the audit trail.
+
+6
+00:00:25,330 --> 00:00:30,044
+At a glance: twenty-eight schemes in seventeen sectors, twenty links between schemes,
+
+7
+00:00:30,044 --> 00:00:33,150
+and fifty-eight rules that can be checked automatically.
+
+8
+00:00:33,430 --> 00:00:36,890
+Search for solar, and PM-KUSUM and PM-Surya Ghar appear.
+
+9
+00:00:37,170 --> 00:00:43,387
+Surya Ghar pays up to seventy-eight thousand rupees, but only for homes. Government buildings get nothing,
+
+10
+00:00:43,387 --> 00:00:45,850
+so it cannot fund a Panchayat office roof.
+
+11
+00:00:46,130 --> 00:00:50,707
+Filter by drinking water, and Jal Jeevan Mission 2.0 shows:
+
+12
+00:00:50,707 --> 00:00:56,060
+it runs to December 2028 and shares cost fifty-fifty with Tamil Nadu.
+
+13
+00:00:56,340 --> 00:00:59,300
+At least half of its village water committee must be women.
+
+14
+00:00:59,580 --> 00:01:04,260
+In agriculture, some schemes are checked and others are still marked not yet verified.
+
+15
+00:01:04,540 --> 00:01:07,975
+Per Drop More Crop is checked: sixty-forty cost sharing,
+
+16
+00:01:07,975 --> 00:01:13,250
+a fifty-five percent subsidy for small and marginal farmers, and a five hectare limit.
+
+17
+00:01:13,530 --> 00:01:17,080
+In Plan Project, the officer describes the work in plain words.
+
+18
+00:01:17,360 --> 00:01:20,890
+SchemeSense ranks the matching schemes and explains each match.
+
+19
+00:01:21,170 --> 00:01:26,040
+It warns where the same money could be counted twice, and shows where schemes can work together.
+
+20
+00:01:26,320 --> 00:01:30,440
+It also draws the order of steps, including hand-offs between departments.
+
+21
+00:01:30,720 --> 00:01:33,870
+Check Proposal uses fixed rules, not AI guesses.
+
+22
+00:01:34,150 --> 00:01:40,990
+Under the sixteenth Finance Commission, at least half of the basic grant must go to sanitation, waste or water.
+
+23
+00:01:40,990 --> 00:01:42,530
+Forty-five percent fails.
+
+24
+00:01:42,810 --> 00:01:45,360
+Fifty percent, with evidence attached, passes.
+
+25
+00:01:45,640 --> 00:01:50,640
+Every check is saved with a fingerprint of the evidence, and the audit entries are chained together.
+
+26
+00:01:50,920 --> 00:01:53,980
+If anyone edits an old entry, verification fails.
+
+27
+00:01:54,260 --> 00:02:00,067
+The Rule Lab reads guideline text or a PDF, pulls out the rules, flags missing clause references,
+
+28
+00:02:00,067 --> 00:02:03,480
+and checks that funding shares total one hundred percent.
+
+29
+00:02:03,760 --> 00:02:07,320
+It also compares versions, to show what a new guideline tightens.
+
+30
+00:02:07,600 --> 00:02:11,903
+So what makes SchemeSense different? Most portals tell you which schemes exist.
+
+31
+00:02:11,903 --> 00:02:16,260
+SchemeSense helps you fund a project, and checks whether the proposal will pass.
+
+32
+00:02:16,540 --> 00:02:21,256
+It does this with eight connected goals. Match a plain-language goal to schemes.
+
+33
+00:02:21,256 --> 00:02:27,800
+Explain every answer with a source link. Detect conflicts between schemes. Plan steps and department hand-offs.
+
+34
+00:02:28,080 --> 00:02:34,804
+Check compliance with evidence and an audit trail. Extract rules from guideline text. Reconcile funding tables.
+
+35
+00:02:34,804 --> 00:02:37,590
+And show what a new guideline version changes.
+
+36
+00:02:37,870 --> 00:02:42,710
+No AI model decides a verdict, so the same input always gives the same result.
+
+37
+00:02:42,990 --> 00:02:45,720
+It works in English, Tamil, Hindi and Malayalam.
+
+38
+00:02:46,000 --> 00:02:49,530
+It also has dark and high-contrast modes for easier reading.
+
+39
+00:02:49,810 --> 00:02:54,613
+SchemeSense is decision support: the officer always decides. It is a prototype,
+
+40
+00:02:54,613 --> 00:02:56,680
+not an official government portal.
